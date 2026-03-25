@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A5632;
+  --color-primary-light: #2E7D4F;
+  --color-primary-dark: #0E3B1F;
+  --color-cream: #FAF6F0;
+  --color-warm: #F0E8DB;
+  --color-text: #1A1A1A;
+  --color-text-light: #5A5A4F;
+  --color-accent: #C49A3C;
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scroll animations */
+.scroll-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+/* Page transitions */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s ease;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+/* Mobile menu transition */
+.slide-enter-active,
+.slide-leave-active {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+.slide-enter-from,
+.slide-leave-to {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+.slide-enter-to,
+.slide-leave-from {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* Blog prose styles */
+.prose h1 { font-size: 1.875rem; font-family: var(--font-heading); color: var(--color-primary); font-weight: 600; margin-top: 2rem; margin-bottom: 1rem; }
+.prose h2 { font-size: 1.5rem; font-family: var(--font-heading); color: var(--color-primary); font-weight: 600; margin-top: 2rem; margin-bottom: 0.75rem; }
+.prose h3 { font-size: 1.25rem; font-family: var(--font-heading); color: var(--color-primary); font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.prose p { line-height: 1.75; margin-bottom: 1rem; color: var(--color-text); }
+.prose ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+.prose ol { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 1rem; }
+.prose li { line-height: 1.75; margin-bottom: 0.25rem; }
+.prose strong { font-weight: 600; color: var(--color-primary-dark); }
+.prose a { color: var(--color-primary-light); text-decoration: underline; }
+.prose a:hover { color: var(--color-primary); }
+.prose blockquote { border-left: 4px solid var(--color-warm); padding-left: 1rem; font-style: italic; color: var(--color-text-light); }
+.prose code { background: var(--color-warm); padding: 0.125rem 0.375rem; border-radius: 0.25rem; font-size: 0.875rem; }
+.prose pre { background: var(--color-primary-dark); color: white; padding: 1rem; border-radius: 0.75rem; overflow-x: auto; margin-bottom: 1rem; }
+.prose pre code { background: transparent; padding: 0; }
+
+/* Counter animation */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

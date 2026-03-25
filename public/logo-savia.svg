@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140" fill="none">
+  <g stroke="#1A5632" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Trunk -->
+    <path d="M50 62 L50 92" stroke-width="3.5"/>
+    <!-- Central stem -->
+    <path d="M50 62 L50 28" stroke-width="2.8"/>
+    <!-- Top fork -->
+    <path d="M50 28 L40 14" stroke-width="2"/>
+    <path d="M50 28 L60 14" stroke-width="2"/>
+    <path d="M50 28 L50 8" stroke-width="2"/>
+    <!-- Left main branch -->
+    <path d="M50 50 L30 36" stroke-width="2.2"/>
+    <path d="M30 36 L18 26" stroke-width="1.8"/>
+    <path d="M30 36 L16 42" stroke-width="1.8"/>
+    <!-- Right main branch -->
+    <path d="M50 50 L70 36" stroke-width="2.2"/>
+    <path d="M70 36 L82 26" stroke-width="1.8"/>
+    <path d="M70 36 L84 42" stroke-width="1.8"/>
+    <!-- Nodes -->
+    <circle cx="50" cy="8" r="3.5" fill="#1A5632"/>
+    <circle cx="40" cy="14" r="3" fill="#1A5632"/>
+    <circle cx="60" cy="14" r="3" fill="#1A5632"/>
+    <circle cx="18" cy="26" r="3" fill="#1A5632"/>
+    <circle cx="16" cy="42" r="2.5" fill="#1A5632"/>
+    <circle cx="82" cy="26" r="3" fill="#1A5632"/>
+    <circle cx="84" cy="42" r="2.5" fill="#1A5632"/>
+    <circle cx="30" cy="36" r="2" fill="#1A5632"/>
+    <circle cx="70" cy="36" r="2" fill="#1A5632"/>
+    <!-- Roots -->
+    <path d="M50 92 Q44 104 36 114 Q30 120 24 124" stroke-width="2.5"/>
+    <path d="M50 92 Q48 106 46 120 Q45 126 44 132" stroke-width="2"/>
+    <path d="M50 92 Q52 106 54 120 Q55 126 56 132" stroke-width="2"/>
+    <path d="M50 92 Q56 104 64 114 Q70 120 76 124" stroke-width="2.5"/>
+    <path d="M50 92 Q42 100 34 106 Q28 110 22 112" stroke-width="1.8"/>
+    <path d="M50 92 Q58 100 66 106 Q72 110 78 112" stroke-width="1.8"/>
+  </g>
+</svg>
