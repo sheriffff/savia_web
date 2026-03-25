@@ -1,3 +1,7 @@
+<script setup>
+import { contact } from '@/contact'
+</script>
+
 <template>
   <div class="bg-cream min-h-screen">
     <!-- Hero -->
@@ -14,7 +18,7 @@
         <!-- WhatsApp -->
         <a
           v-animate
-          href="https://wa.me/573007800503"
+          :href="contact.phone.whatsapp"
           target="_blank"
           class="bg-white rounded-2xl p-8 border border-warm hover:shadow-lg transition-all group block"
         >
@@ -23,13 +27,13 @@
           </div>
           <h3 class="font-heading text-xl font-semibold text-primary mb-2">WhatsApp</h3>
           <p class="text-text-light text-sm mb-3">Escríbenos directamente para una respuesta rápida.</p>
-          <span class="text-primary font-medium text-sm group-hover:translate-x-1 inline-block transition-transform">+57 300 780 0503 &rarr;</span>
+          <span class="text-primary font-medium text-sm group-hover:translate-x-1 inline-block transition-transform">{{ contact.phone.display }} &rarr;</span>
         </a>
 
         <!-- Phone -->
         <a
           v-animate="{ delay: '0.1s' }"
-          href="tel:+573007800503"
+          :href="contact.phone.href"
           class="bg-white rounded-2xl p-8 border border-warm hover:shadow-lg transition-all group block"
         >
           <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
@@ -37,14 +41,14 @@
           </div>
           <h3 class="font-heading text-xl font-semibold text-primary mb-2">Teléfono</h3>
           <p class="text-text-light text-sm mb-3">Llámanos para hablar directamente con nuestro equipo.</p>
-          <span class="text-primary font-medium text-sm group-hover:translate-x-1 inline-block transition-transform">+57 300 780 0503 &rarr;</span>
+          <span class="text-primary font-medium text-sm group-hover:translate-x-1 inline-block transition-transform">{{ contact.phone.display }} &rarr;</span>
         </a>
       </div>
 
       <!-- Email -->
       <a
         v-animate="{ delay: '0.2s' }"
-        href="mailto:savia.inteligencia.artificial@gmail.com"
+        :href="contact.email.href"
         class="block bg-white rounded-2xl p-8 border border-warm hover:shadow-lg transition-all group"
       >
         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
@@ -53,15 +57,15 @@
           </div>
           <div>
             <h3 class="font-heading text-xl font-semibold text-primary mb-1">Correo electrónico</h3>
-            <span class="text-primary-light font-medium group-hover:translate-x-1 inline-block transition-transform">savia.inteligencia.artificial@gmail.com &rarr;</span>
+            <span class="text-primary-light font-medium group-hover:translate-x-1 inline-block transition-transform">{{ contact.email.address }} &rarr;</span>
           </div>
         </div>
       </a>
 
       <!-- Location -->
       <div v-animate="{ delay: '0.3s' }" class="mt-12 text-center text-text-light">
-        <p class="font-heading text-lg text-primary font-medium mb-1">Cali, Colombia</p>
-        <p class="text-sm">América Latina</p>
+        <p class="font-heading text-lg text-primary font-medium mb-1">{{ contact.location.city }}</p>
+        <p class="text-sm">{{ contact.location.region }}</p>
       </div>
     </section>
   </div>

@@ -71,10 +71,7 @@ Headings use `font-heading` class. Body inherits `font-sans`.
 2. Add an entry to `src/content/blog/posts.js`
 
 ## Contact Info
-Update in these files when contact details change:
-- `src/views/ContactoView.vue`
-- `src/views/HomeView.vue` (CTA section)
-- `src/components/FooterSection.vue`
+All contact data lives in `src/contact.js` (single source of truth). Update only that file when contact details change.
 
 ## Brand
 - Name: **savIA** (lowercase "sav", uppercase "IA")

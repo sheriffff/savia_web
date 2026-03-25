@@ -1,3 +1,7 @@
+<script setup>
+import { contact } from '@/contact'
+</script>
+
 <template>
   <footer class="bg-primary-dark text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -36,14 +40,14 @@
           <h3 class="font-heading text-lg font-semibold mb-4">Contacto</h3>
           <ul class="space-y-2 text-sm text-white/70">
             <li>
-              <a href="tel:+573007800503" class="hover:text-white transition-colors">+57 300 780 0503</a>
+              <a :href="contact.phone.href" class="hover:text-white transition-colors">{{ contact.phone.display }}</a>
             </li>
             <li>
-              <a href="mailto:savia.inteligencia.artificial@gmail.com" class="hover:text-white transition-colors break-all">
-                savia.inteligencia.artificial@gmail.com
+              <a :href="contact.email.href" class="hover:text-white transition-colors break-all">
+                {{ contact.email.address }}
               </a>
             </li>
-            <li>Cali, Colombia</li>
+            <li>{{ contact.location.city }}</li>
           </ul>
         </div>
       </div>

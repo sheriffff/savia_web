@@ -1,5 +1,6 @@
 <script setup>
 import { RouterLink } from 'vue-router'
+import { contact } from '@/contact'
 </script>
 
 <template>
@@ -20,7 +21,7 @@ import { RouterLink } from 'vue-router'
         </p>
         <div v-animate="{ delay: '0.4s' }" class="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="https://wa.me/573007800503"
+            :href="contact.phone.whatsapp"
             target="_blank"
             class="inline-flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-primary-dark transition-colors"
           >
@@ -28,7 +29,7 @@ import { RouterLink } from 'vue-router'
             Hablemos por WhatsApp
           </a>
           <a
-            href="tel:+573007800503"
+            :href="contact.phone.href"
             class="inline-flex items-center justify-center gap-2 border-2 border-primary text-primary px-8 py-4 rounded-full text-lg font-medium hover:bg-primary hover:text-white transition-colors"
           >
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
@@ -132,7 +133,7 @@ import { RouterLink } from 'vue-router'
         </p>
         <div v-animate="{ delay: '0.2s' }" class="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="https://wa.me/573007800503"
+            :href="contact.phone.whatsapp"
             target="_blank"
             class="inline-flex items-center justify-center gap-2 bg-white text-primary px-8 py-4 rounded-full text-lg font-medium hover:bg-cream transition-colors"
           >
@@ -140,7 +141,7 @@ import { RouterLink } from 'vue-router'
             WhatsApp
           </a>
           <a
-            href="tel:+573007800503"
+            :href="contact.phone.href"
             class="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-white hover:text-primary transition-colors"
           >
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
