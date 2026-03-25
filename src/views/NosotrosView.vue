@@ -14,8 +14,29 @@
     <section class="pb-28 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
       <h2 v-animate class="font-heading text-3xl text-primary font-semibold text-center mb-16">Nuestro equipo</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-        <!-- Manuel -->
+        <!-- Jefferson -->
         <div v-animate class="bg-white rounded-2xl p-8 border border-warm text-center">
+          <img
+            src="/images/team/jefferson.png"
+            alt="Jefferson Martínez López"
+            class="w-36 h-36 rounded-full mx-auto mb-6 object-cover"
+          />
+          <h3 class="font-heading text-2xl font-semibold text-primary">Jefferson Martínez López</h3>
+          <p class="text-primary-light font-medium mt-1">CCO</p>
+          <div class="mt-3 space-y-0.5 text-sm text-text-light">
+            <p>Mag. Física</p>
+            <p>Gerente y Director, Espacio Biosfera</p>
+          </div>
+          <div class="mt-6 flex items-center justify-center gap-3">
+            <a href="https://biosferaconsultoria.com/" target="_blank" class="inline-flex items-center gap-2.5 bg-gradient-to-r from-teal-600 to-emerald-600 text-white px-6 py-2.5 rounded-full text-base font-medium hover:from-teal-700 hover:to-emerald-700 shadow-md hover:shadow-lg transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              Biosfera Consultoría
+            </a>
+          </div>
+        </div>
+
+        <!-- Manuel -->
+        <div v-animate="{ delay: '0.15s' }" class="bg-white rounded-2xl p-8 border border-warm text-center">
           <img
             src="/images/team/manuel.png"
             alt="Manuel López Sheriff"
@@ -37,27 +58,6 @@
             </a>
             <a href="/docs/CV_MLS_EN.pdf" download class="w-10 h-10 bg-cream rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" aria-label="Descargar CV">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Jefferson -->
-        <div v-animate="{ delay: '0.15s' }" class="bg-white rounded-2xl p-8 border border-warm text-center">
-          <img
-            src="/images/team/jefferson.png"
-            alt="Jefferson Martínez López"
-            class="w-36 h-36 rounded-full mx-auto mb-6 object-cover"
-          />
-          <h3 class="font-heading text-2xl font-semibold text-primary">Jefferson Martínez López</h3>
-          <p class="text-primary-light font-medium mt-1">CCO</p>
-          <div class="mt-3 space-y-0.5 text-sm text-text-light">
-            <p>Mag. Física</p>
-            <p>Gerente y Director, Espacio Biosfera</p>
-          </div>
-          <div class="mt-6 flex items-center justify-center gap-3">
-            <a href="https://biosferaconsultoria.com/" target="_blank" class="inline-flex items-center gap-2 bg-cream text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-white transition-colors">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              Biosfera Consultoría
             </a>
           </div>
         </div>
